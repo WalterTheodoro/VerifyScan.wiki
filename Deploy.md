@@ -49,6 +49,12 @@ Sem SSH, os logs são lidos por um comando que passa pelo *run-command* da Azure
 linhas mais recentes de um serviço, ou só as de uma requisição. O que aparece neles está em
 [[Observabilidade]].
 
+## Ver as métricas
+
+As métricas não ficam abertas na internet. São lidas pelo mesmo caminho dos logs: um comando do
+*run-command* pede as métricas de dentro do servidor e devolve um resumo. O token que protege as
+métricas não sai do backend.
+
 ## Limites conhecidos
 
 - **Uma máquina só.** Se ela cai, o site cai até ser religada. O que protege os dados é a

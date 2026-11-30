@@ -33,8 +33,8 @@ duração), `ia_falhou` (motivo), `cota_excedida`, `login_falhou` (motivo, nunca
 
 ## Limites conhecidos
 
-- **As métricas não são alcançáveis de fora em produção:** o backend não é público, e consultar
-  `/metrics` no servidor ficou pendente.
+- **As métricas não são alcançáveis de fora em produção:** o backend não é público. Elas são
+  lidas de dentro do servidor, a pedido e resumidas, sem que o token saia do backend.
 - **Os contadores ficam na memória do processo** e zeram a cada deploy. O gasto com a IA, que
   precisa ser exato, fica no banco.
 - **Não há painel** nem monitor externo de disponibilidade.

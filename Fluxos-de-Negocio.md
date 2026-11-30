@@ -59,8 +59,8 @@ flowchart TB
     navegador["No navegador: confere o formato e o<br/>tamanho e refaz a imagem sem metadados"]
     disponivel{"A leitura por IA<br/>está disponível?"}
     fora["503: a leitura de prints não está<br/>disponível; cole o texto"]:::fim
-    cota{"Cabe na cota de hoje?<br/>(um print gasta 3)"}
-    semcota["429: a cota de prints acabou;<br/>cole o texto"]:::fim
+    cota{"Ainda há análise com IA hoje?<br/>(texto ou print, cada um vale 1)"}
+    semcota["429: as análises com IA de hoje<br/>acabaram; cole o texto"]:::fim
     leitura["A IA lê a imagem: o texto de cada<br/>balão e quem mandou, até 10 s"]
     leu{"Achou uma conversa<br/>com mensagem recebida?"}
     naoleu["422: não conseguimos ler;<br/>envie outro print ou cole o texto"]:::fim
@@ -90,7 +90,8 @@ O que importa neste fluxo:
 
 ## 3. Conta e histórico
 
-Ter conta é opcional. Ela serve para guardar as análises por 7 dias e dá uma cota maior de IA.
+Ter conta é opcional. Ela serve para guardar as análises por 7 dias e dá uma cota maior de IA
+(10 análises por dia, contra 3 sem conta).
 
 | Passo | O que a pessoa faz | O que o sistema garante |
 |---|---|---|
